@@ -1,0 +1,29 @@
+
+<p><img src="https://i.stack.imgur.com/d8NM0.jpg" width=800 alt="Collaborative work in insects.">
+
+(**Image credit:** Imgur.com, CC license) 
+
+[Wikis](https://en.wikipedia.org/wiki/Wiki) are an essential collaboration tool for project documentation. As you shall see, they are very easy to use and gets you going in a very short time. There are many examples of the popularity of Wikis use, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
+
+On the other hand, [Github.com](https://github.com) is a very useful platform for storing and sharing files. It is specifically designed for keeping track of software/document copies being shared within a collaborative community. Github also provides different tools to help not only software/document development, but also provides more tools for software management and documentation, the Wikis being one of them.  
+
+In this tutorial we are going to help you in creating your first Wiki in Github.
+
+To create a Wiki in Github, we need to do the following steps:
+
+1. Open a [Github.com](https://github.com) account with your personal e-mail, if you don't already have one.
+
+2. Login to your Github account.
+
+3. Create a new repository named "Roots2022" by selecting the green button.
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo1.png?raw=true" width=800 alt="Create a new Github repository.">
+
+and the fill out the following option menu:
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo2.png?raw=true" width=800 alt="New repository option menu">
+
+So now the 
+
+
+ 
