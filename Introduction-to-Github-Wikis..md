@@ -23,7 +23,27 @@ and the fill out the following option menu:
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo2.png?raw=true" width=800 alt="New repository option menu">
 
-So now the 
+After saving the menu, you have your new repository ready for creating a documentation wiki.
 
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo3.png?raw=true" width=800 alt="New repository option menu">
 
  
+4. We proceed next to create our first wiki page, by selecting the Wiki Tab and select the "Create the first page" green button. 
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki1.png?raw=true" width=800 alt="Github Wiki">
+
+5. The Wiki editor opens for creating the Wiki main page called "Home". We can edit the main page contents, and save changes when done. This is a "live document" edition, there is no autosave option. Please be aware that if you close the tab or navigate away from this page without saving or publishing the contents yo will loose your work.
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki2.png?raw=true" width=800 alt="Github Wiki Home">
+
+6. 
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki3.png?raw=true" width=800 alt="Github Wiki Home">
+
+7. 
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki4.png?raw=true" width=800 alt="Github Wiki Home">
+
+8. 
+
+<p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki5.png?raw=true" width=800 alt="Github Wiki Home">
