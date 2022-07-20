@@ -36,14 +36,24 @@ After saving the menu, you have your new repository ready for creating a documen
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki2.png?raw=true" width=800 alt="Github Wiki Home">
 
-6. 
+6. At this stage we have our Wiki ready for start adding/creating new wiki subpages that will go below the main page.
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki3.png?raw=true" width=800 alt="Github Wiki Home">
 
-7. 
+7. Next, we can create a new page, by defining the new page name, named here "About". After finishing editing the contents, we save our work. 
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki4.png?raw=true" width=800 alt="Github Wiki Home">
 
-8. 
+8. At the end, we have our Wiki with a Home page and an extra About page, ready for further editions and additions. Nice work! :100:
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki5.png?raw=true" width=800 alt="Github Wiki Home">
+
+
+***
+
+Created: 07/20/2022 (C. Lizárraga);
+Last update: 07/20/2022 (C. Lizárraga)
+
+<img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[<img src="https://datascience.arizona.edu/sites/default/files/Data%20Science%20Institute_Webheader%20%281%29.svg" width="256">](https://www.datascience.arizona.edu)
