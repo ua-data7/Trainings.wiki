@@ -1,7 +1,7 @@
 
 <p><img src="https://the-public-domain-review.imgix.net/collections/george-mayerle-s-eye-test-chart-ca-1907/24144418457_451b169334_h.jpg?w=1600" width=800 alt="Collaborative work in insects.">
 
-(**Image credit:** George Mayerle’s Eye Test Chart (ca. 1907). PublicDomainReview.Org) 
+(**Image credit:** George Mayerle’s Eye Test Chart (ca. 1907). [PublicDomainReview.Org](https://publicdomainreview.org/collection/george-mayerle-s-eye-test-chart-ca-1907)) 
 
 [Wikis](https://en.wikipedia.org/wiki/Wiki) are essential online collaboration tools for project documentation. As you shall see, they are very easy to use and can get you going in a very short time. There are many examples of the popularity of Wikis, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
 
