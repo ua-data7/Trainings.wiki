@@ -15,7 +15,7 @@ To create a Wiki in Github, we need to do the following steps:
 
 **1.** Open a [Github.com](https://github.com) account with your personal e-mail, if you don't already have one.
 
-**2.** Login to your Github account.
+**2.** Login into your Github account.
 
 **3.** Create a new repository, here we will name it "Roots2022" by selecting the green button.
 
