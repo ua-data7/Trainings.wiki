@@ -3,19 +3,19 @@
 
 (**Image credit:** Imgur.com, CC license) 
 
-[Wikis](https://en.wikipedia.org/wiki/Wiki) are an essential collaboration tool for project documentation. As you shall see, they are very easy to use and gets you going in a very short time. There are many examples of the popularity of Wikis use, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
+[Wikis](https://en.wikipedia.org/wiki/Wiki) are an essential online collaboration tool for project documentation. As you shall see, they are very easy to use and gets you going in a very short time. There are many examples of the popularity of Wikis use, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
 
 On the other hand, [Github.com](https://github.com) is a very useful platform for storing and sharing files. It is specifically designed for keeping track of software/document copies being shared within a collaborative community. Github also provides different tools to help not only software/document development, but also provides more tools for software management and documentation, the Wikis being one of them.  
 
-In this tutorial we are going to help you in creating your first Wiki in Github.
+In this tutorial we are going to help you in creating your first online Wiki in Github.
 
 To create a Wiki in Github, we need to do the following steps:
 
-1. Open a [Github.com](https://github.com) account with your personal e-mail, if you don't already have one.
+**1.** Open a [Github.com](https://github.com) account with your personal e-mail, if you don't already have one.
 
-2. Login to your Github account.
+**2.** Login to your Github account.
 
-3. Create a new repository named "Roots2022" by selecting the green button.
+**3.** Create a new repository, here we will name it "Roots2022" by selecting the green button.
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo1.png?raw=true" width=800 alt="Create a new Github repository.">
 
@@ -28,23 +28,23 @@ After saving the menu, you have your new repository ready for creating a documen
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_NewRepo3.png?raw=true" width=800 alt="New repository option menu">
 
  
-4. We proceed next to create our first wiki page, by selecting the Wiki Tab and select the "Create the first page" green button. 
+**4.** We proceed next to create our first wiki page, by selecting the Wiki Tab and select the "Create the first page" green button. 
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki1.png?raw=true" width=800 alt="Github Wiki">
 
-5. The Wiki editor opens for creating the Wiki main page called "Home". We can edit the main page contents, and save changes when done. This is a "live document" edition, there is no autosave option. Please be aware that if you close the tab or navigate away from this page without saving or publishing the contents yo will loose your work.
+**5.** The Wiki editor opens for creating the Wiki main page called "Home". We can edit the main page contents, and save changes when done. This is a "live document" edition, there is no autosave option. Please be aware that if you close the tab or navigate away from this page without saving or publishing the contents yo will loose your work.
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki2.png?raw=true" width=800 alt="Github Wiki Home">
 
-6. At this stage we have our Wiki ready for start adding/creating new wiki subpages that will go below the main page.
+**6.** At this stage we have our Wiki ready for start adding/creating new wiki subpages that will go below the main page.
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki3.png?raw=true" width=800 alt="Github Wiki Home">
 
-7. Next, we can create a new page, by defining the new page name, named here "About". After finishing editing the contents, we save our work. 
+**7.** Next, we can create a new page, by defining the new page name, named here "About". After finishing editing the contents, we save our work. 
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki4.png?raw=true" width=800 alt="Github Wiki Home">
 
-8. At the end, we have our Wiki with a Home page and an extra About page, ready for further editions and additions. Nice work! :100:
+**8.** At the end, we have our Wiki with a Home page and an extra About page, ready for further editions and additions. Nice work! :100:
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki5.png?raw=true" width=800 alt="Github Wiki Home">
 
@@ -52,7 +52,7 @@ After saving the menu, you have your new repository ready for creating a documen
 ***
 
 Created: 07/20/2022 (C. Lizárraga);
-Last update: 07/20/2022 (C. Lizárraga)
+Last update: 07/24/2022 (C. Lizárraga)
 
 <img src="https://mirrors.creativecommons.org/presskit/buttons/88x31/png/by-nc-sa.png" width="128">  [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
