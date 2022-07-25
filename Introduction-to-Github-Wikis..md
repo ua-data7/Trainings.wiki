@@ -1,11 +1,11 @@
 
-<p><img src="https://i.stack.imgur.com/d8NM0.jpg" width=800 alt="Collaborative work in insects.">
+<p><img src="https://the-public-domain-review.imgix.net/collections/george-mayerle-s-eye-test-chart-ca-1907/24144418457_451b169334_h.jpg?w=1600" width=800 alt="Collaborative work in insects.">
 
-(**Image credit:** Imgur.com, CC license) 
+(**Image credit:** George Mayerle’s Eye Test Chart (ca. 1907). PublicDomainReview.Org) 
 
-[Wikis](https://en.wikipedia.org/wiki/Wiki) are an essential online collaboration tool for project documentation. As you shall see, they are very easy to use and gets you going in a very short time. There are many examples of the popularity of Wikis use, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
+[Wikis](https://en.wikipedia.org/wiki/Wiki) are essential online collaboration tools for project documentation. As you shall see, they are very easy to use and can get you going in a very short time. There are many examples of the popularity of Wikis, the [Wikipedia](https://en.wikipedia.org/wiki/Main_Page) being the basic model.
 
-On the other hand, [Github.com](https://github.com) is a very useful platform for storing and sharing files. It is specifically designed for keeping track of software/document copies being shared within a collaborative community. Github also provides different tools to help not only software/document development, but also provides more tools for software management and documentation, the Wikis being one of them.  
+On the other hand, [Github.com](https://github.com) is a very useful platform for storing and sharing files. It is specifically designed for keeping track of software/documents being shared within a collaborative community. Github also provides different tools to help not only software development, but also provides more tools for software management and documentation, the Wikis being one of them.  
 
 In this tutorial we are going to help you in creating your first online Wiki in Github.
 
@@ -52,7 +52,7 @@ After saving the menu, you have your new repository ready for creating a documen
 
 ## The Wiki Editor
 
-Github provide you with a Wiki Editor, shown in step 5. It is a text editor that allows you to combine text and document instructions (markup commands).
+Github provide you with a Wiki Editor, shown in step **5**. It is a text editor that allows you to combine text and document instructions (markup commands).
 
 In this case Github uses their [Markup Language flavor.](https://gist.github.com/ChrisTollefson/a3af6d902a74a0afd1c2d79aadc9bb3f#file-1_markup-md). [Markup languages](https://en.wikipedia.org/wiki/Markup_language) combine text content with text format instructions. We may be already familiar with other familiar markup languages like [HTML](https://en.wikipedia.org/wiki/HTML) used for composing web pages, [LaTeX](https://en.wikipedia.org/wiki/LaTeX) widely used in academia as a scientific document preparation,  system, [XML](https://en.wikipedia.org/wiki/XML) [file format](https://en.wikipedia.org/wiki/File_format) file format used for storing, transmitting, and reconstructing arbitrary data. 
 
