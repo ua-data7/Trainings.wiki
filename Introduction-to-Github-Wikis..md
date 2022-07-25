@@ -72,7 +72,7 @@ Markup | Display
 | Cited text | Indented text |
 | `-` | Horizontal ruler |
  
-But you can also insert other markup instructions like tables, heading sizes, paragraphs, footnotes, code blocks, and more. [Please read more about the Github Markup Language](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). You will find that you can even use your favorite [emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md). :octocat:   
+But you can also insert other markup instructions like tables, paragraphs, footnotes, math equations, code blocks, and more. [Please read more about the Github Markup Language](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax). You will find that you can even use your favorite [emojis](https://github.com/ikatyang/emoji-cheat-sheet/blob/master/README.md). :octocat:   
 
 ***
 
