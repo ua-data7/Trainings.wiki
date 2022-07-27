@@ -9,6 +9,10 @@ On the other hand, [Github.com](https://github.com) is a very useful platform fo
 
 In this tutorial we are going to help you in creating your first online Wiki in Github.
 
+
+***
+
+
 ## Getting started 
 
 To create a Wiki in Github, we need to do the following steps:
@@ -49,6 +53,9 @@ After saving the menu, you have your new repository ready for creating a documen
 **8.** At the end, we have our Wiki with a Home page and an extra About page, ready for further editions and additions. Nice work! :100:
 
 <p><img src="https://github.com/ua-data7/Trainings/blob/main/docs/images/GH_Wiki5.png?raw=true" width=800 alt="Github Wiki Home">
+
+
+***
 
 ## The Wiki Editor
 
