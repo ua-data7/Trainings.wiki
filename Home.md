@@ -1,5 +1,5 @@
-Welcome to the Tutorials wiki!
+Welcome to the Roots for Resilience wikis!
 
-Here you will find a collection of basic general tutorials on software tools. 
+Here you will find a collection of wikis developed by the different cohorts. 
 
  
