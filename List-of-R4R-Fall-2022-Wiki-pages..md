@@ -8,5 +8,5 @@
 |  Zhiming Zhong| [Wiki](https://github.com/zhimingzhong1/R4R_Notebook/wiki) |
 | Alexandra Lalor | [Wiki](https://github.com/alexandralalor/R4R/wiki) |
 | Fai/Wasimon Tosuratana | [Wiki](https://github.com/fai-wasimon/r4r_lab_notebook/wiki)|
-
+|    Abbie | https://github.com/aboatwr/R4R/wiki/1.--Learning-and-Application-Notebook-9.14.22 |
    
