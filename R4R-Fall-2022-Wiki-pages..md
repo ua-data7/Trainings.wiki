@@ -7,5 +7,6 @@
 | Gift Chukwuonye | [Wiki](https://github.com/GChukwuonye/R4R_Notebook)|
 |  Zhiming Zhong| [Wiki](https://github.com/zhimingzhong1/R4R_Notebook/wiki) |
 | Alexandra Lalor | https://github.com/alexandralalor/R4R/wiki |
+| Fai/Wasimon Tosuratana | [Wiki](https://github.com/fai-wasimon/r4r_lab_notebook/wiki)|
 
    
