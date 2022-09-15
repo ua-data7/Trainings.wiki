@@ -11,4 +11,5 @@
 |    Abbie Boatwright | [Abbie's Wiki](https://github.com/aboatwr/R4R/wiki/1.--Learning-and-Application-Notebook-9.14.22) |
 | Jordann Brendecke | [Wiki](https://github.com/jbrendecke/R4R_Notebook/wiki) |
 | Erika Austhof | [Wiki](https://github.com/austhofe/LearningDataScience/wiki) |
+| Tahsin Nishat | [Wiki](https://github.com/tahsin-nishat/R4R/wiki) |
    
