@@ -1,5 +1,5 @@
 
-<p><img src="https://the-public-domain-review.imgix.net/collections/george-mayerle-s-eye-test-chart-ca-1907/24144418457_451b169334_h.jpg?w=1600" width=800 alt="Collaborative work in insects.">
+<p><img src="https://pdr-assets.b-cdn.net/collections/george-mayerle-s-eye-test-chart-ca-1907/24144418457_451b169334_h.jpg?width=1600&height=765 " width=800 alt="Collaborative work in insects.">
 
 (**Image credit:** George Mayerle’s Eye Test Chart (ca. 1907). [PublicDomainReview.Org](https://publicdomainreview.org/collection/george-mayerle-s-eye-test-chart-ca-1907)) 
 
